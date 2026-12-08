@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /archive/
+Sitemap: https://memorywall.co.kr/sitemap.xml
