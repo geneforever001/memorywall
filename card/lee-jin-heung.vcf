@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:이;진흥;;;
+FN:이진흥
+ORG:진포에버(주)
+TITLE:대표이사
+TEL;TYPE=WORK,VOICE:032-822-0555
+TEL;TYPE=WORK,FAX:0504-031-9411
+EMAIL;TYPE=INTERNET,WORK:geneforever001@gmail.com
+URL:https://www.memorywall.co.kr
+ADR;TYPE=WORK:;;송도과학로 80\, 101동 207호 (송도 AIT센터);연수구;인천광역시;;대한민국
+END:VCARD
