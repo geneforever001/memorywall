@@ -84,6 +84,7 @@ body.renewal header nav {
 
 body.renewal header nav a {
     position: relative;
+    margin-left: 0;
     width: auto;
     flex: 0 0 auto;
     padding: 10px 15px !important;
@@ -131,6 +132,7 @@ body.renewal header nav .nav-dropdown summary:hover,
 body.renewal header nav .nav-dropdown[open] summary,
 body.page-church header nav .nav-memory summary,
 body.page-temple header nav .nav-memory summary,
+body.page-pet header nav .nav-pet summary,
 body.page-digital header nav .nav-digital summary {
     color: #fff;
     background: rgba(255,255,255,.1);
