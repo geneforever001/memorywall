@@ -1,4 +1,5 @@
 :root {
+    --renewal-title-font: "Malgun Gothic", "맑은 고딕", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
     --renewal-ink: #183239;
     --renewal-navy: #12333c;
     --renewal-navy-deep: #0b252c;
@@ -219,15 +220,14 @@ body.renewal .hero::before {
 }
 
 body.renewal .hero h1 {
-    max-width: 840px;
+    max-width: 1040px;
     margin: 0 0 22px !important;
     color: #fff !important;
-    font-family: Georgia, "Noto Serif KR", serif;
+    font-family: var(--renewal-title-font);
     font-size: clamp(2.35rem, 5.5vw, 4.65rem) !important;
-    font-weight: 650 !important;
+    font-weight: 800 !important;
     line-height: 1.18 !important;
     letter-spacing: -.045em !important;
-    text-shadow: 0 8px 34px rgba(0,0,0,.24);
 }
 
 body.renewal .hero > p {
@@ -490,15 +490,34 @@ body.renewal .section-title,
 body.renewal section > h2,
 body.renewal section h2 {
     color: var(--renewal-navy) !important;
-    font-family: Georgia, "Noto Serif KR", serif;
+    font-family: var(--renewal-title-font);
     font-size: clamp(2rem, 3.6vw, 3.15rem) !important;
     line-height: 1.28 !important;
     letter-spacing: -.04em !important;
 }
 
+/* 큰 제목: 맑은 고딕의 가장 굵은 글씨에 같은 글씨를 살짝 겹쳐 한 단계 더 두껍게 */
+body.renewal .hero h1,
+body.renewal .section-title,
+body.renewal section h2,
+body.renewal .featured-video-block h2,
+body.renewal .featured-video-block h3,
+.digital-heading h1,
+.signup-intro h1,
+.temple-gallery h3,
+.temple-record-heading h3 {
+    font-weight: 800 !important;
+    text-shadow: .014em 0 currentColor, -.014em 0 currentColor, 0 .007em currentColor;
+}
+
+body.renewal .hero h1 {
+    text-shadow: .014em 0 currentColor, -.014em 0 currentColor, 0 .007em currentColor, 0 8px 34px rgba(0,0,0,.24);
+}
+
 body.renewal .section-title::before,
 body.renewal section > h2::before {
     content: "GENE FOREVER";
+    text-shadow: none;
     display: block;
     margin-bottom: 10px;
     color: var(--renewal-gold);
@@ -530,7 +549,7 @@ body.page-home section:nth-of-type(even) > div:first-child[style*="grid"] {
 
 body.page-home section h2[style] {
     color: var(--renewal-navy) !important;
-    font-family: Georgia, "Noto Serif KR", serif;
+    font-family: var(--renewal-title-font);
     font-size: clamp(1.9rem, 3.4vw, 2.8rem) !important;
     line-height: 1.3 !important;
 }
@@ -694,7 +713,7 @@ body.renewal .featured-video-block {
 body.renewal .featured-video-block h2,
 body.renewal .featured-video-block h3 {
     color: var(--renewal-navy) !important;
-    font-family: Georgia, "Noto Serif KR", serif;
+    font-family: var(--renewal-title-font);
     font-size: clamp(1.75rem, 3vw, 2.45rem) !important;
 }
 
@@ -811,6 +830,90 @@ body.renewal footer {
 
 body.renewal footer a { color: #f4ddb7 !important; }
 
+/* 약관 팝업 기본 모양
+   메인·교회·반려동물·DNA파크 페이지 안의 팝업 스타일과 같은 값이며,
+   자체 팝업 스타일이 없는 사찰·가족기록·가입신청 페이지에서도 같은 팝업이 뜨게 합니다.
+   :where()로 우선순위를 0으로 두어, 페이지 안에 팝업 스타일이 있으면 그쪽이 항상 이깁니다
+   (예: 메인 페이지의 휴대전화용 여백 28px 20px). */
+:where(.modal-overlay) {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+:where(.modal-overlay.show) {
+    display: flex;
+    opacity: 1;
+}
+
+:where(.modal-content) {
+    background-color: var(--white, #ffffff);
+    padding: 40px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 650px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    transform: translateY(-20px);
+    transition: transform 0.3s ease;
+}
+
+:where(.modal-overlay.show .modal-content) {
+    transform: translateY(0);
+}
+
+:where(.modal-close) {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 2rem;
+    color: #999;
+    cursor: pointer;
+    transition: color 0.3s;
+    line-height: 1;
+}
+
+:where(.modal-close:hover) {
+    color: var(--primary-navy, var(--renewal-navy));
+}
+
+:where(.modal-title) {
+    color: var(--primary-navy, var(--renewal-navy));
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+:where(.modal-body) {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.8;
+    text-align: left;
+}
+
+:where(.modal-body h4) {
+    color: var(--primary-navy, var(--renewal-navy));
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    :where(.modal-content) {
+        padding: 28px 20px;
+    }
+}
+
 body.renewal .modal-overlay { backdrop-filter: blur(9px); }
 
 body.renewal .modal-content {
@@ -853,7 +956,7 @@ body.page-digital {
 .digital-heading h1 {
     margin: 0;
     color: var(--renewal-navy);
-    font-family: Georgia, "Noto Serif KR", serif;
+    font-family: var(--renewal-title-font);
     font-size: clamp(2.25rem, 5vw, 4.4rem);
     line-height: 1.13;
     letter-spacing: -.05em;
@@ -903,15 +1006,15 @@ body.page-digital {
 .signup-intro h1 {
     margin: 0;
     color: #fff;
-    font-family: Georgia, "Noto Serif KR", serif;
+    font-family: var(--renewal-title-font);
     font-size: clamp(2.1rem, 4.5vw, 3.7rem);
     line-height: 1.2;
 }
 
-.signup-intro p {
+body.renewal .signup-intro p {
     max-width: 840px;
-    margin: 15px 0 0;
-    color: rgba(255,255,255,.8);
+    margin: 15px 0 0 !important;
+    color: rgba(255,255,255,.88) !important;
     font-size: 1.05rem;
     line-height: 1.8;
 }
