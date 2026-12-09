@@ -130,14 +130,8 @@
       canvas.width = Math.round(W * ratio);
       canvas.height = Math.round(H * ratio);
       ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-      // 로고 아래와 이름 위 사이에 꼭 맞는 크기와 높이를 잡는다.
-      const tilt = .13, box = canvas.getBoundingClientRect();
-      const face = canvas.closest('.face');
-      const logo = face && face.querySelector('.logo') ? face.querySelector('.logo').getBoundingClientRect() : null;
-      const under = logo ? logo.bottom - box.top : H * .2, beside = logo ? logo.right - box.left : W * .25;
-      const amp = Math.max(18, Math.min(W * .132, (H - under - 16 - beside * tilt) / 2.22));
-      const high = under + 6 + 1.11 * amp - (W / 2 - beside) * tilt, low = H - 10 - W / 2 * tilt - 1.11 * amp;
-      o = { amp, y: (high + low) / 2, tilt, cut: .52, cell: Math.max(4, Math.round(amp * .135)) };
+      const tilt = .13, amp = Math.max(16, Math.min(W * .15, (H - W * tilt - 12) / 2.22));
+      o = { amp, y: H / 2, tilt, cut: .56, cell: Math.max(4, Math.round(amp * .135)) };
       draw();
     };
     const tick = (now) => {

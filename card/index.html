@@ -7,7 +7,7 @@
 <meta name="description" content="IT 종합 시스템 구축 회사. DNA 기반의 메모리얼 헤리티지 시스템 구축 전문">
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#1f2557">
+<meta name="theme-color" content="#e5e7f0">
 <meta name="format-detection" content="telephone=no, address=no, email=no">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="진포에버(주)">
@@ -20,125 +20,59 @@
 <link rel="icon" href="assets/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="card.css?v=3">
+<link rel="stylesheet" href="card.css?v=4">
 </head>
 <body>
-<main class="card">
+<main class="home">
 
-  <section class="face" aria-label="명함">
-    <div class="band" aria-hidden="true"><canvas data-helix></canvas></div>
-    <img class="logo" src="assets/logo-white.png" width="420" height="123" alt="진포에버 GENE FOREVER">
+  <article class="card" aria-labelledby="name">
+    <header class="top"><img src="assets/logo.png" width="640" height="161" alt="진포에버 GENE FOREVER"></header>
 
-    <div class="who">
-      <p class="role">대표이사</p>
-      <div class="name"><h1>이진흥</h1><p class="roman" lang="en">Lee Jin Heung</p></div>
-      <p class="firm"><b>진포에버(주)</b><span>IT 종합 시스템 구축 회사</span></p>
+    <section class="hero">
+      <canvas data-helix aria-hidden="true"></canvas>
+      <p class="eyebrow">IT 종합 시스템 구축 회사</p>
+      <h1 id="name">이진흥</h1>
+      <p class="role">진포에버(주) 대표이사</p>
       <p class="spec">DNA 기반의 메모리얼 헤리티지 시스템 구축 전문</p>
-
-      <div class="quick">
-        <a href="tel:032-822-0555">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.7a13 13 0 0 0 6.1 6.1l1.7-2.3 4.6 1.8V19a1.8 1.8 0 0 1-1.9 1.8C10.500 20.300 3.700 13.500 3.200 5.400A1.800 1.800 0 0 1 5 3.500Z"/></svg>
-          전화
-        </a>
-        <a href="mailto:geneforever001@gmail.com">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 5.500h17v13h-17zM3.800 6l8.200 7 8.200-7"/></svg>
-          이메일
-        </a>
-        <a href="lee-jin-heung.vcf" data-save>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11.500a3.900 3.900 0 1 0 0-7.800 3.900 3.900 0 0 0 0 7.800ZM3 20.300c.4-3.700 3.300-6 7-6 1.400 0 2.700.3 3.700.9M18 14.500v6.400M14.800 17.700h6.400"/></svg>
-          연락처 저장
-        </a>
-      </div>
-    </div>
-
-    <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
-  </section>
-
-  <div class="inside">
-
-    <section class="docs" aria-label="자료 보기">
-      <a class="proposal" href="proposal.html">
-        <span class="proposal-text">
-          <strong>반려동물 헤리티지관<br>구축 제안서</strong>
-          <em><span>제안서</span> 보기
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </em>
-        </span>
-        <img src="assets/hall.jpg" srcset="assets/hall-small.jpg 900w, assets/hall.jpg 1800w" sizes="(min-width: 960px) 54vw, 100vw" width="1800" height="978" alt="반려동물 헤리티지관 안의 접수대와 화면, 서가, 영상실">
-      </a>
-      <div class="more">
-        <a href="proposal.html#store">
-          <img src="assets/store-thumb.jpg" width="640" height="480" loading="lazy" alt="">
-          <i aria-hidden="true"></i>
-          <span>매장 완성 영상</span>
-        </a>
-        <a href="https://memorywall.co.kr/pet/" target="_blank" rel="noopener">
-          <img src="assets/homepage.jpg" width="960" height="600" loading="lazy" alt="">
-          <span>헤리티지관 홈페이지</span>
-        </a>
-      </div>
     </section>
 
-    <section class="work">
-      <h2>사업 내용</h2>
-      <p class="lead">기획과 디자인, 개발, 운영 지원까지 한곳에서 맡는 IT 종합 시스템 구축 회사입니다.</p>
+    <div class="inner">
+      <a class="project" href="proposal.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h3.500v15H4zM7.500 4.500H11v15H7.500zM12.300 5.600l3.400-.9 3.900 14.500-3.400.9zM3 19.500h9"/></svg><span><strong>헤리티지관 제안서 보기</strong><small>반려동물 헤리티지관 구축 사업</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
 
-      <article class="main-work">
-        <img src="assets/wall.jpg" width="900" height="962" loading="lazy" alt="책 모양 보존함이 꽂힌 서가와 QR 화면이 켜진 기억의 벽">
-        <div>
-          <h3>DNA 기반 메모리얼 헤리티지 시스템</h3>
-          <p>DNA 오브제와 서가, 화면, 휴대전화를 하나로 잇는 추모 시스템을 구축합니다.</p>
-          <ul>
-            <li>교회·사찰 기억의 벽</li>
-            <li>반려동물 헤리티지관</li>
-            <li>DNA 파크</li>
-            <li>디지털 족보</li>
-          </ul>
-        </div>
-      </article>
+      <nav class="tiles" aria-label="명함 활용 메뉴">
+        <a href="mailto:geneforever001@gmail.com?subject=%EC%82%AC%EC%97%85%20%EB%AC%B8%EC%9D%98"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 5.500h17v13h-17zM3.800 6l8.200 7 8.200-7"/></svg><span><strong>사업 문의</strong><small>메일 작성 열기</small></span></a>
+        <a href="lee-jin-heung.vcf" data-save><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.500h13v17H5zM18 7.500h2.500M18 12h2.500M18 16.500h2.500M11.500 8.500v7M8 12h7"/></svg><span><strong>주소록에 저장</strong><small>연락처 파일 받기</small></span></a>
+        <a href="https://memorywall.co.kr/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500a8.500 8.500 0 1 0 0 17 8.500 8.500 0 0 0 0-17ZM3.500 12h17M12 3.500c2.400 2.400 3.600 5.300 3.600 8.500S14.400 18.100 12 20.500C9.600 18.100 8.400 15.200 8.400 12S9.600 5.900 12 3.500Z"/></svg><span><strong>회사 홈페이지</strong><small>공식 사이트 열기</small></span></a>
+        <button type="button" data-share="https://memorywall.co.kr/card/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M8 7l4-3.500L16 7M6.500 10.500H4v10h16v-10h-2.500"/></svg><span><strong>명함 공유</strong><small>카톡·문자에 보내기</small></span></button>
+      </nav>
+      <p class="status" data-share-status role="status"></p>
 
-      <div class="works">
-        <article>
-          <img src="assets/work-card.jpg" width="640" height="480" loading="lazy" alt="휴대전화에 띄운 디지털 명함">
-          <h3>고급 디지털 명함 제작</h3>
-          <p>지금 보시는 이 명함처럼, 누르면 회사 소개와 제안서가 열립니다.</p>
-        </article>
-        <article>
-          <img src="assets/work-home.jpg" width="640" height="480" loading="lazy" alt="컴퓨터 화면에 띄운 홈페이지">
-          <h3>홈페이지 제작</h3>
-          <p>회사와 상품에 맞게 기획하고 디자인해 만듭니다.</p>
-        </article>
-        <article>
-          <img src="assets/work-video.jpg" width="640" height="480" loading="lazy" alt="재생 단추가 있는 홍보 영상 화면">
-          <h3>홍보 영상 제작</h3>
-          <p>소개 영상부터 짧은 세로 영상까지 만듭니다.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="contact">
-      <h2>연락처</h2>
-      <dl data-contact="진포에버(주) 대표이사 이진흥">
-        <div><dt>전화</dt><dd><a href="tel:032-822-0555">032-822-0555</a></dd></div>
-        <div><dt>팩스</dt><dd>0504-031-9411</dd></div>
-        <div><dt>이메일</dt><dd><a href="mailto:geneforever001@gmail.com">geneforever001@gmail.com</a></dd></div>
-        <div><dt>홈페이지</dt><dd><a href="https://www.memorywall.co.kr" target="_blank" rel="noopener">www.memorywall.co.kr</a></dd></div>
-        <div><dt>주소</dt><dd><a href="https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%20%EC%97%B0%EC%88%98%EA%B5%AC%20%EC%86%A1%EB%8F%84%EA%B3%BC%ED%95%99%EB%A1%9C%2080" target="_blank" rel="noopener">인천광역시 연수구 송도과학로 80, 101동 207호 (송도 AIT센터)</a></dd></div>
+      <h2>진포에버(주)</h2>
+      <dl class="contact" data-contact="진포에버(주) 대표이사 이진흥">
+        <div><dt>대표전화</dt><dd><a href="tel:032-822-0555"><b>032-822-0555</b></a></dd></div>
+        <div><dt>이메일</dt><dd><a href="mailto:geneforever001@gmail.com"><b>geneforever001@gmail.com</b></a></dd></div>
+        <div><dt>주소</dt><dd><a href="https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%20%EC%97%B0%EC%88%98%EA%B5%AC%20%EC%86%A1%EB%8F%84%EA%B3%BC%ED%95%99%EB%A1%9C%2080" target="_blank" rel="noopener">인천광역시 연수구 송도과학로 80, 101동 207호 (송도 AIT센터)</a></dd></div>
         <div><dt>전시장</dt><dd><a href="https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%20%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%20%EC%96%91%EC%82%B0%EB%A1%9C%2053" target="_blank" rel="noopener">서울시 영등포구 양산로 53, 월드메르디앙비즈센터 6층 610호</a></dd></div>
       </dl>
-      <button class="copy" type="button" data-copy>연락처 복사</button>
-      <p class="copy-status" data-copy-status role="status"></p>
-      <textarea class="copy-text" data-copy-text rows="7" readonly hidden aria-label="복사할 연락처"></textarea>
-    </section>
+      <button class="copy" type="button" data-copy><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 8.500h11v12h-11zM15.500 8.500v-5h-11v12h4"/></svg>회사 연락처 복사</button>
+      <p class="status" data-copy-status role="status"></p>
+    </div>
+    <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
+  </article>
 
-    <footer class="foot">
-      <p>진포에버(주)</p>
-      <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
-    </footer>
-  </div>
+  <section class="panel list" aria-labelledby="works">
+      <h2 id="works">업무 종목</h2>
+      <ul>
+        <li><a href="dna.html"><img src="assets/thumb-dna.jpg" width="480" height="360" loading="lazy" alt=""><span><strong>DNA 기반 메모리얼 헤리티지 시스템 구축</strong><small>교회 · 사찰 · DNA파크 · 가족기록</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+        <li><a href="proposal.html"><img src="assets/thumb-pet.jpg" width="480" height="360" loading="lazy" alt=""><span><strong>반려동물 헤리티지관 구축</strong><small>사업 제안서 · 매장 완성 영상</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+        <li><a href="namecard.html"><img src="assets/thumb-card.jpg" width="480" height="360" loading="lazy" alt=""><span><strong>고급 디지털 명함 제작</strong><small>카톡으로 보내는 명함</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+        <li><a href="homepage.html"><img src="assets/thumb-home.jpg" width="480" height="360" loading="lazy" alt=""><span><strong>홈페이지 제작</strong><small>기획 · 디자인 · 제작</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+        <li><a href="video.html"><img src="assets/thumb-video.jpg" width="480" height="360" loading="lazy" alt=""><span><strong>홍보 영상 제작</strong><small>소개 영상 · 공간 완성 영상 · 세로 영상</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+      </ul>
+  </section>
 
 </main>
-<script src="helix.js?v=4"></script>
-<script src="card.js?v=3"></script>
+<script src="helix.js?v=5"></script>
+<script src="card.js?v=4"></script>
 </body>
 </html>
