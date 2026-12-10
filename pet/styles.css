@@ -287,6 +287,14 @@ h3 { font-size: 23px; line-height: 1.4; font-weight: 600; letter-spacing: -.025e
 .big-tel { display: inline-block; margin-top: 30px; font-size: clamp(44px, 6.4vw, 92px); font-weight: 600; line-height: 1.15; letter-spacing: -.03em; color: var(--peach); text-decoration: none; white-space: nowrap; }
 .big-tel:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 12px; }
 .call-dog { position: absolute; right: max(0px, calc(50vw - 620px)); bottom: 0; width: min(42vw, 580px); height: auto; aspect-ratio: 760 / 610; object-fit: cover; object-position: 50% 0; }
+.send { max-width: calc(58vw - 64px); margin-top: 30px; }
+.call .send > p:first-child { margin-top: 0; font-size: 19px; }
+.send-act { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.send-act .btn { min-height: 54px; padding: 0 24px; font-weight: 500; }
+button.btn-line { background: transparent; }
+.send-act b { font-weight: 600; color: var(--peach); }
+.call .send-note { margin-top: 14px; font-size: 16px; line-height: 1.6; text-wrap: pretty; }
+.send-note:empty { display: none; }
 
 /* 바닥 */
 .foot { background: var(--night); color: rgba(255, 255, 255, .78); font-size: 15px; line-height: 1.8; }
@@ -364,6 +372,10 @@ h3 { font-size: 23px; line-height: 1.4; font-weight: 600; letter-spacing: -.025e
   .call p { font-size: 17px; }
   .big-tel { font-size: clamp(40px, 12.6vw, 72px); margin-top: 22px; }
   .call-dog { position: static; width: 92%; height: auto; aspect-ratio: 760 / 620; margin: 26px auto 0; }
+  .send { max-width: none; margin-top: 24px; }
+  .call .send > p:first-child { font-size: 17px; }
+  .send-act { flex-direction: column; }
+  .send-act .btn { min-height: 52px; padding: 0 16px; font-size: 17px; }
   .foot-in { grid-template-columns: 1fr; padding-block: 44px 48px; }
   .dock {
     position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; height: 60px;
