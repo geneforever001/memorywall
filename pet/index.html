@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="630">
 <link rel="icon" href="assets/icon.png" type="image/png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="styles.css?v=1208">
+<link rel="stylesheet" href="styles.css?v=1210c">
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
@@ -319,6 +319,14 @@
       <h2><span data-pet>몽이</span> 이야기를<br>들려주세요</h2>
       <p>이름과 나이, 요즘 건강만 말씀해 주시면 됩니다.</p>
       <a class="big-tel" data-tel href="tel:032-822-0555" data-info="전화">032-822-0555</a>
+      <div class="send">
+        <p>카톡이나 메일로 문의하셔도 됩니다.</p>
+        <div class="send-act">
+          <button class="btn btn-line" type="button" id="kakaoCopy">카카오톡 ID <b data-info="카카오톡 ID">jinheunglee</b></button>
+          <a class="btn btn-line" data-mail href="mailto:genever0101@gmail.com">메일 <b data-info="이메일">genever0101@gmail.com</b></a>
+        </div>
+        <p class="send-note" id="sendNote" aria-live="polite"></p>
+      </div>
     </div>
     <img class="call-dog" src="assets/dog-small.webp" width="760" height="893" loading="lazy" alt="">
   </section>
@@ -340,7 +348,22 @@
 
 <a class="dock" data-tel href="tel:032-822-0555">전화 상담 <b data-info="전화">032-822-0555</b></a>
 
-<script src="site-info.js?v=1208"></script>
-<script src="app.js?v=1208"></script>
+<button class="chat-open" id="chatOpen" type="button" aria-expanded="false" aria-controls="chat"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8.2L6 20.6V17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>물어보기</button>
+<div class="chat" id="chat" role="dialog" aria-labelledby="chatTitle" hidden>
+  <div class="chat-head">
+    <p id="chatTitle"><b data-info="관 이름">반려동물 헤리티지관</b> 도우미</p>
+    <button class="chat-x" id="chatClose" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="chat-log" id="chatLog" role="log" aria-live="polite"></div>
+  <form class="chat-form" id="chatForm" autocomplete="off">
+    <label class="sr" for="chatInput">궁금한 점 적기</label>
+    <input id="chatInput" type="text" maxlength="200" placeholder="궁금한 점을 적어 주세요" enterkeyhint="send">
+    <button type="submit" aria-label="보내기"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6v6.4l12.6 2-12.6 2z"/></svg></button>
+  </form>
+</div>
+
+<script src="site-info.js?v=1210"></script>
+<script src="app.js?v=1210c"></script>
+<script src="chat.js?v=1210c"></script>
 </body>
 </html>
