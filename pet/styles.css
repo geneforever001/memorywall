@@ -388,3 +388,57 @@ button.btn-line { background: transparent; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* 챗봇(헤리티지관 도우미) */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.chat-open {
+  position: fixed; z-index: 40; right: 24px; bottom: 24px;
+  display: inline-flex; align-items: center; gap: 8px; height: 52px; padding: 0 22px 0 18px;
+  border: 0; border-radius: 999px; background: var(--peach); color: #2c1a0e;
+  font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 24px rgba(7, 41, 43, .28);
+}
+.chat-open:hover { background: #ffdcc0; }
+.chat-open svg { flex: none; }
+.chat {
+  position: fixed; z-index: 50; right: 24px; bottom: 90px;
+  display: flex; flex-direction: column; width: 380px; height: min(620px, calc(100vh - 120px));
+  background: #fff; color: var(--ink); border-radius: 16px; overflow: hidden;
+  box-shadow: 0 18px 48px rgba(7, 41, 43, .32);
+}
+.chat[hidden] { display: none; }
+.chat-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 10px 12px 20px; background: var(--deep); color: #fff; }
+.chat-head p { font-size: 16px; line-height: 1.4; }
+.chat-head b { font-weight: 600; }
+.chat-x { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 8px; background: transparent; color: #fff; cursor: pointer; }
+.chat-x:hover { background: rgba(255, 255, 255, .12); }
+.chat-log { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 18px 16px 10px; overflow-y: auto; overscroll-behavior: contain; }
+.chat-msg { max-width: 88%; padding: 11px 14px; border-radius: 14px; font-size: 15.5px; line-height: 1.65; }
+.chat-msg p + p { margin-top: 6px; }
+.chat-msg b { font-weight: 600; }
+.chat-bot { align-self: flex-start; background: var(--mist); border-top-left-radius: 4px; }
+.chat-me { align-self: flex-end; background: var(--teal); color: #fff; border-top-right-radius: 4px; }
+.chat-typing { display: flex; gap: 5px; padding: 16px; }
+.chat-typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--ink-soft); opacity: .35; animation: chat-dot 1s infinite; }
+.chat-typing i:nth-child(2) { animation-delay: .15s; }
+.chat-typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes chat-dot { 50% { opacity: .9; } }
+.chat-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chat-chips button { min-height: 36px; padding: 4px 13px; border: 1px solid rgba(28, 106, 109, .45); border-radius: 18px; background: #fff; color: var(--teal); font-size: 14.5px; font-weight: 500; line-height: 1.4; text-align: left; cursor: pointer; }
+.chat-chips button:hover { background: var(--mist); }
+.chat-acts { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+.chat-act { display: flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid rgba(28, 106, 109, .35); border-radius: 8px; background: #fff; color: var(--ink); font-size: 15px; font-weight: 500; text-decoration: none; text-align: left; cursor: pointer; }
+.chat-act:hover { border-color: var(--teal); }
+.chat-note { margin-top: 2px; font-size: 14px; line-height: 1.55; color: var(--ink-soft); }
+.chat-form { display: flex; gap: 8px; padding: 10px 12px 12px; border-top: 1px solid var(--line); background: #fff; }
+.chat-form input { flex: 1; min-width: 0; height: 44px; padding: 0 16px; border: 1px solid rgba(20, 40, 42, .25); border-radius: 22px; background: #fff; font-size: 16px; }
+.chat-form input:focus { border-color: var(--teal); }
+.chat-form button { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--deep); color: #fff; cursor: pointer; }
+@media (max-width: 760px) {
+  .chat-open { right: 14px; bottom: 74px; height: 48px; padding: 0 18px 0 14px; font-size: 16px; }
+  .chat { top: 0; left: 0; right: 0; bottom: auto; width: auto; height: 100%; border-radius: 0; }
+  .chat-on, .chat-on body { overflow: hidden; }
+  .chat-on .chat-open { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chat-typing i { animation: none; }
+}

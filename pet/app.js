@@ -14,7 +14,7 @@
 
   /* 카톡·메일로 보내기: 메일은 제목과 적을 항목을 미리 채우고, 카카오톡 ID는 눌러서 복사 */
   if (info['이메일']) $$('[data-mail]').forEach(a => {
-    const subject = (info['관 이름'] || '') + ' 상담';
+    const subject = '[홈페이지 문의] ' + (info['관 이름'] || '') + ' 상담';
     const body = '아이 이름: \r\n나이: \r\n요즘 건강: \r\n연락받을 전화번호: \r\n';
     a.href = 'mailto:' + info['이메일'] + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   });
