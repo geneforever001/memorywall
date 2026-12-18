@@ -465,6 +465,13 @@ main > section.cta-section { color: #fff; background: var(--night); }
 .digital-frame iframe { display: block; width: 100%; height: min(1050px, 82vh); min-height: 720px; background: #fff; border: 0; }
 .digital-frame-note { margin-top: 14px; color: var(--ink-soft); font-size: 1rem; text-align: right; }
 .digital-frame-note a { color: var(--navy); font-weight: 700; }
+/* 가입 문의: 칸 어디를 눌러도 가입신청으로 */
+.digital-join { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 20px 32px; margin-top: 40px; padding: clamp(26px, 3.6vw, 42px) clamp(24px, 4.4vw, 52px); color: #fff; background: var(--night); border-radius: 14px; }
+.digital-join h2 { color: #fff; font-size: clamp(1.5rem, 1.15rem + 1.1vw, 2rem); }
+.digital-join p { margin-top: 8px; color: rgba(255, 255, 255, .84); }
+.digital-join .cta-button { flex: none; min-height: 60px; padding-inline: 34px; font-size: 1.1875rem; }
+.digital-join .cta-button::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+.digital-join:hover .cta-button { background: #fdebcd; border-color: #fdebcd; }
 
 .signup-intro { padding: clamp(30px, 5vw, 60px); color: #fff; background: var(--night); border-radius: 14px; }
 .signup-intro h1 { color: #fff; font-size: clamp(2rem, 1.3rem + 2.6vw, 3.25rem); }
@@ -623,6 +630,8 @@ main > section.cta-section { color: #fff; background: var(--night); }
     .membership-fee-card dd { text-align: left; }
     .digital-frame iframe { min-height: 640px; height: 78vh; }
     .digital-frame-note { text-align: left; }
+    .digital-join { flex-direction: column; align-items: stretch; margin-top: 32px; text-align: center; }
+    .digital-join .cta-button { padding-inline: 18px; }
     .cta-actions .cta-button { padding-inline: 18px; }
 }
 
